@@ -21,8 +21,8 @@ public class BackCommand extends AbstractMCommand {
             send(sender, "back-none");
             return;
         }
-        plugin.getBackLocationManager().save(player);
-        player.teleportAsync(loc).thenAccept(success -> {
+        player.teleportAsync(loc, org.bukkit.event.player.PlayerTeleportEvent.TeleportCause.COMMAND)
+                .handle((success, error) -> Boolean.TRUE.equals(success) && error == null).thenAccept(success -> {
             plugin.runFor(sender, () -> send(sender, success ? "back-done" : "teleport-failed"));
         });
     }

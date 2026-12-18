@@ -28,10 +28,12 @@ public final class BackLocationManager {
     }
 
     public void save(Player player) {
-        Location value = player.getLocation();
-        locations.put(player.getUniqueId(), StoredLocation.from(value));
-        Map<UUID, StoredLocation> snapshot = new HashMap<>(locations);
-        plugin.getServer().getAsyncScheduler().runNow(plugin, task -> write(snapshot));
+        save(player.getUniqueId(), player.getLocation());
+    }
+
+    public void save(UUID player, Location origin) {
+        locations.put(player, StoredLocation.from(origin));
+        plugin.getServer().getAsyncScheduler().runNow(plugin, task -> saveNow());
     }
 
     public Location get(UUID uuid) {
@@ -42,7 +44,7 @@ public final class BackLocationManager {
     }
 
     public void clear(UUID uuid) { locations.remove(uuid); }
-    public void saveNow() { write(new HashMap<>(locations)); }
+    public synchronized void saveNow() { write(new HashMap<>(locations)); }
 
     private void load() {
         if (!Files.isRegularFile(file)) return;
@@ -62,7 +64,7 @@ public final class BackLocationManager {
         }
     }
 
-    private synchronized void write(Map<UUID, StoredLocation> snapshot) {
+    private void write(Map<UUID, StoredLocation> snapshot) {
         try {
             Files.createDirectories(file.getParent());
             Path temp = file.resolveSibling(file.getFileName() + ".tmp");

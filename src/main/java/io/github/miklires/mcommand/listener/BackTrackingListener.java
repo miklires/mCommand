@@ -1,6 +1,7 @@
 package io.github.miklires.mcommand.listener;
 
 import org.bukkit.event.EventHandler;
+import org.bukkit.event.EventPriority;
 import org.bukkit.event.Listener;
 import org.bukkit.event.entity.PlayerDeathEvent;
 import org.bukkit.event.player.PlayerTeleportEvent;
@@ -14,12 +15,12 @@ public class BackTrackingListener implements Listener {
         this.plugin = plugin;
     }
 
-    @EventHandler
+    @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
     public void onTeleport(PlayerTeleportEvent event) {
         if (event.getCause() == PlayerTeleportEvent.TeleportCause.COMMAND
                 || event.getCause() == PlayerTeleportEvent.TeleportCause.PLUGIN
                 || event.getCause() == PlayerTeleportEvent.TeleportCause.ENDER_PEARL) {
-            plugin.getBackLocationManager().save(event.getPlayer());
+            plugin.getBackLocationManager().save(event.getPlayer().getUniqueId(), event.getFrom());
         }
     }
 

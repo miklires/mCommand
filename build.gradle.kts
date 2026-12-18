@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "io.github.miklires"
-version = "1.1.1"
+version = "1.1.2"
 
 java {
     toolchain.languageVersion.set(JavaLanguageVersion.of(25))
@@ -17,13 +17,13 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:26.3.build.169-beta")
+    compileOnly("io.papermc.paper:paper-api:26.3.build.277-stable")
     implementation("org.bstats:bstats-bukkit:3.1.0")
 
     testImplementation(platform("org.junit:junit-bom:5.11.4"))
     testImplementation("org.junit.jupiter:junit-jupiter")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
-    testRuntimeOnly("io.papermc.paper:paper-api:26.3.build.169-beta")
+    testRuntimeOnly("io.papermc.paper:paper-api:26.3.build.277-stable")
 }
 
 tasks {
