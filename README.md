@@ -14,7 +14,6 @@
   </p>
 
   <p>
-    <a href="https://bstats.org/plugin/bukkit/mCommand/33356"><img alt="bStats" src="https://img.shields.io/badge/bStats-33356-2F9BE6?style=for-the-badge"></a>
     <a href="https://github.com/miklires/mCommand/releases"><img alt="Release" src="https://img.shields.io/github/v/release/miklires/mCommand?style=for-the-badge"></a>
     <img alt="Java 25" src="https://img.shields.io/badge/Java-25-5382A1?style=for-the-badge">
   </p>
@@ -83,11 +82,9 @@ Brigadier supplies command syntax and online-player suggestions. Commands that a
 
 Base command permissions use `mcommand.command.<command>`. Exemptions default to false; administrative permissions default to operators.
 
-## Telemetry and updates
+## Privacy
 
-mCommand uses [bStats plugin ID 33356](https://bstats.org/plugin/bukkit/mCommand/33356) for anonymous usage statistics. Disable it with `metrics.enabled: false`.
-
-The update setting is separate from telemetry. Disable update discovery with `updates.enabled: false`; no JAR is downloaded or replaced automatically.
+The plugin does not send usage telemetry to external services. The optional update check reads public Modrinth release metadata. It does not send server statistics or install updates. To turn it off, set `updates.enabled: false`.
 
 ## Build
 

@@ -23,7 +23,7 @@ public final class UpdateChecker {
             String id = URLEncoder.encode(project, StandardCharsets.UTF_8);
             HttpRequest request = HttpRequest.newBuilder(URI.create("https://api.modrinth.com/v2/project/" + id + "/version"))
                     .timeout(Duration.ofMillis(plugin.getConfigManager().updateTimeoutMillis()))
-                    .header("User-Agent", "miklires/mCommand/" + plugin.getPluginMeta().getVersion()).GET().build();
+                    .header("User-Agent", "miklires/mCommand").GET().build();
             HttpResponse<String> response = http.send(request, HttpResponse.BodyHandlers.ofString());
             if (response.statusCode() != 200) { plugin.getLogger().warning("Update check returned " + response.statusCode()); return; }
             String current = plugin.getPluginMeta().getVersion();

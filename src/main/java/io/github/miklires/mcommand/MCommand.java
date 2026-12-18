@@ -37,9 +37,6 @@ public final class MCommand extends JavaPlugin {
         getServer().getPluginManager().registerEvents(staffMenu, this);
         getLifecycleManager().registerEventHandler(LifecycleEvents.COMMANDS,
                 event -> new BrigadierCommands(this).register(event.registrar()));
-        if (configManager.isMetricsEnabled() && configManager.getBstatsId() > 0) {
-            new org.bstats.bukkit.Metrics(this, configManager.getBstatsId());
-        }
         getServer().getAsyncScheduler().runNow(this, task -> new UpdateChecker(this).check());
         getLogger().info("mCommand enabled");
     }

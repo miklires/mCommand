@@ -72,10 +72,6 @@ moderation:
     # Frozen players may still ask for help or submit a report.
     allowed-commands: [help, msg, tell, report]
 
-metrics:
-  enabled: true
-  bstats-id: 33356
-
 updates:
   enabled: true
   modrinth-project-id: "mcommand"

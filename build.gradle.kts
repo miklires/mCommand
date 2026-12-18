@@ -18,8 +18,6 @@ repositories {
 
 dependencies {
     compileOnly("io.papermc.paper:paper-api:26.3.build.277-stable")
-    implementation("org.bstats:bstats-bukkit:3.1.0")
-
     testImplementation(platform("org.junit:junit-bom:5.11.4"))
     testImplementation("org.junit.jupiter:junit-jupiter")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
@@ -32,7 +30,6 @@ tasks {
     shadowJar {
         archiveClassifier.set("")
         archiveFileName.set("mCommand-${project.version}.jar")
-        relocate("org.bstats", "io.github.miklires.mcommand.libs.bstats")
     }
     build { dependsOn(shadowJar) }
     processResources {
