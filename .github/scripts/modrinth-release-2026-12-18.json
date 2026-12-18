@@ -1,0 +1,110 @@
+[
+  {
+    "repo": "mAuction",
+    "version": "1.2.2",
+    "asset": "mAuction-1.2.2.jar",
+    "commit": "eb9228ad97630d5dc34b005519ef8b97477429a4",
+    "modrinth_id": "I7GnQouP",
+    "type": "release",
+    "game": "26.3"
+  },
+  {
+    "repo": "mCases",
+    "version": "1.0.2",
+    "asset": "mCases-1.0.2.jar",
+    "commit": "af56ca85227523606aa9a54ddb17f2ea3b127e68",
+    "modrinth_id": "IREfxsxp",
+    "type": "release",
+    "game": "26.3"
+  },
+  {
+    "repo": "mChat",
+    "version": "1.0.2",
+    "asset": "mChat-1.0.2.jar",
+    "commit": "65271b9ff7ee859a9aef8802cc14fc82f05e8843",
+    "modrinth_id": "u19ARGo7",
+    "type": "release",
+    "game": "26.3"
+  },
+  {
+    "repo": "mCommand",
+    "version": "1.1.2",
+    "asset": "mCommand-1.1.2.jar",
+    "commit": "92a76e9a72311d07a5650e3f3e88c5f65a7d8c31",
+    "modrinth_id": "MC7YZm2z",
+    "type": "release",
+    "game": "26.3"
+  },
+  {
+    "repo": "mEvents",
+    "version": "1.2.1",
+    "asset": "mEvents-1.2.1.jar",
+    "commit": "729ef1d186de4a74d1e113fb8fb02df8f39c6f13",
+    "modrinth_id": "f24UUNJ6",
+    "type": "release",
+    "game": "26.3"
+  },
+  {
+    "repo": "mMotd",
+    "version": "1.1.2",
+    "asset": "mMotd-1.1.2.jar",
+    "commit": "a9e2f8bf423636c2b812074d383842e8a6ac78ea",
+    "modrinth_id": "lRmgIKnn",
+    "type": "release",
+    "game": "26.3"
+  },
+  {
+    "repo": "mReports",
+    "version": "1.1.2",
+    "asset": "mReports-1.1.2.jar",
+    "commit": "ac38d6042602aab92e5db870106fb2604134d79b",
+    "modrinth_id": "ZRybXlNb",
+    "type": "release",
+    "game": "26.3"
+  },
+  {
+    "repo": "mReputation",
+    "version": "1.2.1",
+    "asset": "mReputation-1.2.1.jar",
+    "commit": "9ae3027b1a73cbc0cccd3623e52d94a8e12791bd",
+    "modrinth_id": "ev6oKjYR",
+    "type": "release",
+    "game": "26.3"
+  },
+  {
+    "repo": "BadRecipeBook",
+    "version": "1.0.3",
+    "asset": "bad-recipe-book-1.0.3.jar",
+    "commit": "d43184ef06ae210f2f08508fd7d5c38e071ee9d3",
+    "modrinth_id": null,
+    "type": "beta",
+    "game": "26.4.1"
+  },
+  {
+    "repo": "ChatUtils",
+    "version": "1.0.3",
+    "asset": "chat-utils-1.0.3.jar",
+    "commit": "01443e85432beaee540c5811fc06d30475ec11cd",
+    "modrinth_id": null,
+    "type": "beta",
+    "game": "26.4.1"
+  },
+  {
+    "repo": "ClearFiles",
+    "version": "1.0.3",
+    "asset": "clear-files-1.0.3.jar",
+    "commit": "d33349a412a3a1f1c38282f3cc67ca3306ad2e6e",
+    "modrinth_id": null,
+    "type": "beta",
+    "game": "26.4.1"
+  },
+  {
+    "repo": "Folders",
+    "version": "1.0.4",
+    "asset": "folders-1.0.4.jar",
+    "commit": "0d920392256d24fa40f15ca3b8a284643c5733d4",
+    "modrinth_id": null,
+    "type": "beta",
+    "game": "26.4.1"
+  }
+]
