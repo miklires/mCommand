@@ -1,6 +1,7 @@
 name: Test-evidenced Minecraft 26.4 plugin metadata
 on:
-  workflow_dispatch:
+  push:
+    branches: [maintenance/exact-26-4-server-matrix-20261218]
 permissions:
   contents: read
 concurrency: exact-26-4-paper-purpur
