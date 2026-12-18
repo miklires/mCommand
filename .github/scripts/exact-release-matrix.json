@@ -134,5 +134,158 @@
     ],
     "patch_existing": true,
     "existing_id": "79Qjjv6C"
+  },
+  {
+    "repo": "mAuth",
+    "pid": "xk0cx4UM",
+    "tag": "paper26.4-preview-1.0.3",
+    "asset": "mAuth-1.0.3-paper26.4-beta.1.jar",
+    "commit": "4a07b2a6da43dd657baf64a2f9b29e02d15521e0",
+    "digest": "sha256:b44809bde5b02b8f5211f4add1090850dc46b8bf04b7874339cf299f10d60e01",
+    "game": "26.4",
+    "loader": "paper",
+    "version": "1.0.3-paper26.4-beta.1",
+    "loaders": [
+      "paper",
+      "purpur"
+    ],
+    "patch_existing": true,
+    "base_id": "VoRMWV3B"
+  },
+  {
+    "repo": "mBans",
+    "pid": "wLjjgN0S",
+    "tag": "paper26.4-preview-1.2.1",
+    "asset": "mBans-1.2.1-paper26.4-beta.1.jar",
+    "commit": "62ee72f70ca5760e9b9a09d27b5d34b920cbb32d",
+    "digest": "sha256:4944bedeb19c906da3d07b3b94d123b72dcc39840b5cbd7a31ff72485d125060",
+    "game": "26.4",
+    "loader": "paper",
+    "version": "1.2.1-paper26.4-beta.1",
+    "loaders": [
+      "paper",
+      "purpur"
+    ],
+    "patch_existing": true,
+    "base_id": "1SLDNreL"
+  },
+  {
+    "repo": "mProfile",
+    "pid": "VIEc33gz",
+    "tag": "paper26.4-preview-1.3.0",
+    "asset": "mProfile-1.3.0-paper26.4-beta.1.jar",
+    "commit": "98c3a1c7672af93446e29cd7ad3b7544f4064660",
+    "digest": "sha256:a33cea6317fd31f2acb3099c49fcfc6716604002c7d32e149260e6f6b7c3d73f",
+    "game": "26.4",
+    "loader": "paper",
+    "version": "1.3.0-paper26.4-beta.1",
+    "loaders": [
+      "paper",
+      "purpur"
+    ],
+    "patch_existing": true,
+    "base_id": "FxsjJmul"
+  },
+  {
+    "repo": "mProtect",
+    "pid": "cq6mLL35",
+    "tag": "paper26.4-preview-1.2.1",
+    "asset": "mProtect-1.2.1-paper26.4-beta.1.jar",
+    "commit": "562e4cc0a5d62b0d5e23c14509480dc6e439288a",
+    "digest": "sha256:7871a8731dc7d8d9b1102125f15d72c4088a97d1c521ec2ae1540020ca8c73fb",
+    "game": "26.4",
+    "loader": "paper",
+    "version": "1.2.1-paper26.4-beta.1",
+    "loaders": [
+      "paper",
+      "purpur"
+    ],
+    "patch_existing": true,
+    "base_id": "36UuaBrQ"
+  },
+  {
+    "repo": "mBadges",
+    "pid": "SEaKdPRq",
+    "tag": "paper26.4-preview-1.0.2",
+    "asset": "mBadges-1.0.2-paper26.4-beta.1.jar",
+    "commit": "a5ca2cc2ab6a713e3a3b914ee977ffc62617a92a",
+    "digest": "sha256:97379a79b2fb0b44e6dfcd4ef729f968d2cbfa6a27c0941fa2f054bd2bc290af",
+    "game": "26.4",
+    "loader": "paper",
+    "version": "1.0.2-paper26.4-beta.1",
+    "loaders": [
+      "paper",
+      "purpur"
+    ],
+    "patch_existing": true,
+    "base_id": "gBaK5vga"
+  },
+  {
+    "repo": "mClans",
+    "pid": "keq0gj2v",
+    "tag": "paper26.4-preview-1.1.1",
+    "asset": "mClans-1.1.1-paper26.4-beta.1.jar",
+    "commit": "51be1aeb32f2715cbdb2c9a490f09fbe8ac331df",
+    "digest": "sha256:b3b1209d5fcd6def63fd0f6ae2ece9fbae2be027fb1be45af6471b7d7ebf28a3",
+    "game": "26.4",
+    "loader": "paper",
+    "version": "1.1.1-paper26.4-beta.1",
+    "loaders": [
+      "paper",
+      "purpur"
+    ],
+    "patch_existing": true,
+    "base_id": "bMoE60L8"
+  },
+  {
+    "repo": "mCodes",
+    "pid": "aQYVxu4G",
+    "tag": "paper26.4-preview-1.1.1",
+    "asset": "mCodes-1.1.1-paper26.4-beta.1.jar",
+    "commit": "5e2d886865f5c4b057355d3ed984bba91f069ccd",
+    "digest": "sha256:fa5d334bf45f9b452fcceb75ee60dd16743a29ee198f09371780d6a97d103200",
+    "game": "26.4",
+    "loader": "paper",
+    "version": "1.1.1-paper26.4-beta.1",
+    "loaders": [
+      "paper",
+      "purpur"
+    ],
+    "patch_existing": true,
+    "base_id": "fyy93NkP"
+  },
+  {
+    "repo": "mColor",
+    "pid": "brdtQutS",
+    "tag": "paper26.4-preview-1.1.1",
+    "asset": "mColor-1.1.1-paper26.4-beta.1.jar",
+    "commit": "c4a9c548cfe394ca3b684e62a6e12303c70a5ec8",
+    "digest": "sha256:61fa8d6a95f59412633f750c0584a89b31373ee0c748b41cb60884f27552bdcc",
+    "game": "26.4",
+    "loader": "paper",
+    "version": "1.1.1-paper26.4-beta.1",
+    "loaders": [
+      "paper",
+      "purpur"
+    ],
+    "patch_existing": true,
+    "base_id": "IOu3J9y5"
+  },
+  {
+    "repo": "mCraft",
+    "pid": "8uaRy5CN",
+    "tag": "paper26.4-preview-1.1.1",
+    "asset": "mCraft-1.1.1-paper26.4-beta.1.jar",
+    "commit": "de940351cac84e54add3912caaaa04e55fbd1aed",
+    "digest": "sha256:6da097388f9a624ab318ef5166c58f6158bbf123075be275330eaee4456c9ee5",
+    "game": "26.4",
+    "loader": "paper",
+    "version": "1.1.1-paper26.4-beta.1",
+    "loaders": [
+      "paper",
+      "purpur"
+    ],
+    "patch_existing": true,
+    "base_id": "OeD374pK"
   }
 ]
