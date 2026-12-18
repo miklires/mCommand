@@ -1,0 +1,28 @@
+[
+  {
+    "repo": "BadRecipeBook",
+    "pid": "rQkcchA9",
+    "asset": "bad-recipe-book-1.0.3-mc26.4-beta.1.jar",
+    "tag": "mc26.4-beta.1",
+    "digest": "sha256:019c060d0af800b143124d45bdab49805f06d828e781a2c59bdef9c0fda9ae1b",
+    "commit": "80b552342db1f5dd9b4c4ca59d938a5386b1568f",
+    "game": "26.4",
+    "loader": "fabric",
+    "version": "1.0.3-mc26.4-beta.1",
+    "base_version": "1.0.3",
+    "base_game": "26.4.1"
+  },
+  {
+    "repo": "ChatUtils",
+    "pid": "zGnK8V4w",
+    "asset": "chat-utils-1.0.3-mc26.4-beta.1.jar",
+    "tag": "mc26.4-beta.1",
+    "digest": "sha256:ca2e2e3e4cd3f9738c9d89a90cbe5cca9359689ce46d5a24c284293af72a35ae",
+    "commit": "1aecb9edd0afdee589707a65568a285f134c6e59",
+    "game": "26.4",
+    "loader": "fabric",
+    "version": "1.0.3-mc26.4-beta.1",
+    "base_version": "1.0.3",
+    "base_game": "26.4.1"
+  }
+]
