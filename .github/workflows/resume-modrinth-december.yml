@@ -1,17 +1,13 @@
-name: Resume December Minecraft releases on Modrinth
+name: Verify Modrinth project and version eligibility
 on:
   workflow_dispatch:
 permissions:
   contents: read
-concurrency:
-  group: modrinth-december-2026-12-18
-  cancel-in-progress: false
 jobs:
-  publish:
+  verify:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - run: python3 .github/scripts/resume-modrinth-december.py
+      - run: python3 .github/scripts/modrinth-project-state.py
         env:
-          GH_TOKEN: ${{ github.token }}
           MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
