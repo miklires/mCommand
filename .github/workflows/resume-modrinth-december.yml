@@ -8,6 +8,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - run: python3 .github/scripts/modrinth-project-state.py
+      - run: python3 .github/scripts/modrinth-release-correction.py
         env:
           MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
