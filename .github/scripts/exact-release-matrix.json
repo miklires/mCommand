@@ -1,158 +1,138 @@
 [
   {
-    "repo": "BadRecipeBook",
-    "pid": "rQkcchA9",
-    "asset": "bad-recipe-book-1.0.3-mc26.4-beta.1.jar",
-    "tag": "mc26.4-beta.1",
-    "digest": "sha256:019c060d0af800b143124d45bdab49805f06d828e781a2c59bdef9c0fda9ae1b",
-    "commit": "80b552342db1f5dd9b4c4ca59d938a5386b1568f",
+    "repo": "mCases",
+    "pid": "IREfxsxp",
+    "tag": "paper26.4-preview-1.0.2",
+    "asset": "mCases-1.0.2-paper26.4-beta.1.jar",
+    "commit": "7c3b5d1c55d58ea2f96c51023df8e3a06588d8bd",
+    "digest": "sha256:557f58832177e772f6aabbc34f28119da56f7070a54f190e465ecdf387fbd4eb",
     "game": "26.4",
-    "loader": "fabric",
-    "version": "1.0.3-mc26.4-beta.1",
-    "base_version": "1.0.3",
-    "base_game": "26.4.1"
-  },
-  {
-    "repo": "ChatUtils",
-    "pid": "zGnK8V4w",
-    "asset": "chat-utils-1.0.3-mc26.4-beta.1.jar",
-    "tag": "mc26.4-beta.1",
-    "digest": "sha256:ca2e2e3e4cd3f9738c9d89a90cbe5cca9359689ce46d5a24c284293af72a35ae",
-    "commit": "1aecb9edd0afdee589707a65568a285f134c6e59",
-    "game": "26.4",
-    "loader": "fabric",
-    "version": "1.0.3-mc26.4-beta.1",
-    "base_version": "1.0.3",
-    "base_game": "26.4.1"
-  },
-  {
-    "repo": "ClearFiles",
-    "pid": "NkxxRw1J",
-    "asset": "clear-files-1.0.3-mc26.4-beta.1.jar",
-    "tag": "mc26.4-beta.1",
-    "digest": "sha256:ba4bd68235354e0fa6bbc1ad47ffd80371be689be9877aeb104129b7c47d9519",
-    "commit": "b6477b619cd67a9b981e9503c8134c3bb5392c8b",
-    "game": "26.4",
-    "loader": "fabric",
-    "version": "1.0.3-mc26.4-beta.1",
-    "base_version": "1.0.3",
-    "base_game": "26.4.1"
-  },
-  {
-    "repo": "Folders",
-    "pid": "T62MltfF",
-    "asset": "folders-1.0.4-mc26.4-beta.1.jar",
-    "tag": "mc26.4-beta.1",
-    "digest": "sha256:0a0f8b2f3d7f9a4fcd0a16491092a2c07f166d0a2957bd0dcaf1b14771fc9a51",
-    "commit": "4b6d8fc57eb6fcfa99d58200136491d7a6ac5a38",
-    "game": "26.4",
-    "loader": "fabric",
-    "version": "1.0.4-mc26.4-beta.1",
-    "base_version": "1.0.4",
-    "base_game": "26.4.1"
-  },
-  {
-    "repo": "mChat",
-    "pid": "u19ARGo7",
-    "asset": "mChat-1.0.2-paper26.4.1-beta.1.jar",
-    "tag": "paper26.4.1-preview-1.0.2",
-    "digest": "sha256:cce0474a86ececd4ebaf905a9ce370d678b24f6e95a365220a8c261700d3b296",
-    "commit": "9ea2944f4bf68f0ffb6282277b568823d25b7355",
-    "game": "26.4.1",
     "loader": "paper",
-    "version": "1.0.2-paper26.4.1-beta.1",
-    "base_version": "1.0.2",
-    "base_game": "26.3"
-  },
-  {
-    "repo": "mCommand",
-    "pid": "MC7YZm2z",
-    "asset": "mCommand-1.1.2-paper26.4.1-beta.1.jar",
-    "tag": "paper26.4.1-preview-1.1.2",
-    "digest": "sha256:95f2899987c2b948e5e7a4e2fcdadfa631a01bc7e555f4f4fe40cee9be7ff5a8",
-    "commit": "408504542eb3b010aaf50e807d59c7cebd25e738",
-    "game": "26.4.1",
-    "loader": "paper",
-    "version": "1.1.2-paper26.4.1-beta.1",
-    "base_version": "1.1.2",
-    "base_game": "26.3"
-  },
-  {
-    "repo": "mMotd",
-    "pid": "lRmgIKnn",
-    "asset": "mMotd-1.1.2-paper26.4.1-beta.1.jar",
-    "tag": "paper26.4.1-preview-1.1.2",
-    "digest": "sha256:33d16093d16e171feb59dba52b77c7484ff9b6113f7eb1243d3b052d92718380",
-    "commit": "f6292687f2b702cc43ff0cc100c2ef03b4eb7f4c",
-    "game": "26.4.1",
-    "loader": "paper",
-    "version": "1.1.2-paper26.4.1-beta.1",
-    "base_version": "1.1.2",
-    "base_game": "26.3"
-  },
-  {
-    "repo": "mReports",
-    "pid": "ZRybXlNb",
-    "asset": "mReports-1.1.2-paper26.4.1-beta.1.jar",
-    "tag": "paper26.4.1-preview-1.1.2",
-    "digest": "sha256:0e0b6829bea857b1e5ed639947334530d8cf301f3c04b6dabb28ac9d41a2d109",
-    "commit": "235ea67abd896471ce038b7b4db7906578ff25c5",
-    "game": "26.4.1",
-    "loader": "paper",
-    "version": "1.1.2-paper26.4.1-beta.1",
-    "base_version": "1.1.2",
-    "base_game": "26.3"
+    "version": "1.0.2-paper26.4-beta.1",
+    "loaders": [
+      "paper",
+      "purpur"
+    ],
+    "patch_existing": true,
+    "existing_id": "nQdgIa3f"
   },
   {
     "repo": "mReputation",
     "pid": "ev6oKjYR",
-    "asset": "mReputation-1.2.1-paper26.4.1-beta.1.jar",
-    "tag": "paper26.4.1-preview-1.2.1",
-    "digest": "sha256:734405caa5cc20e856ef66647f299745eb21aef8b65739f40a8ce5ed97fc71f3",
-    "commit": "de4a01ea97138cd2790f8ed5257e43667eb1cb40",
-    "game": "26.4.1",
+    "tag": "paper26.4-preview-1.2.1",
+    "asset": "mReputation-1.2.1-paper26.4-beta.1.jar",
+    "commit": "afa0752996574921c2918f9092482f1d944ad8c6",
+    "digest": "sha256:6abda7b3c139274812f3d6c57b42b82fe1d397d89a9bcdcce44df346b2dbf2b5",
+    "game": "26.4",
     "loader": "paper",
-    "version": "1.2.1-paper26.4.1-beta.1",
-    "base_version": "1.2.1",
-    "base_game": "26.3"
+    "version": "1.2.1-paper26.4-beta.1",
+    "loaders": [
+      "paper",
+      "purpur"
+    ],
+    "patch_existing": true,
+    "existing_id": "WhsVm30k"
   },
   {
-    "repo": "mAuction",
-    "pid": "I7GnQouP",
-    "asset": "mAuction-1.2.2-paper26.4.1-beta.2.jar",
-    "tag": "paper26.4.1-preview-1.2.2-beta.2",
-    "digest": "sha256:da1a42c65cd84448c28300484419c2a9e648d56c66dda545c5c188e51d8f653c",
-    "commit": "e2563d9ab863533d89dcbdcc4ad77db2fd2ea155",
-    "game": "26.4.1",
+    "repo": "mChat",
+    "pid": "u19ARGo7",
+    "tag": "paper26.4-preview-1.0.2",
+    "asset": "mChat-1.0.2-paper26.4-beta.1.jar",
+    "commit": "16a9137cd28db2c550a83a069acc053172b0cd80",
+    "digest": "sha256:063b62a23f7657000cef92a311a8c8ef9e6e6e2e6ebcca9d309aeb635c0ecab9",
+    "game": "26.4",
     "loader": "paper",
-    "version": "1.2.2-paper26.4.1-beta.2",
-    "base_version": "1.2.2",
-    "base_game": "26.3"
+    "version": "1.0.2-paper26.4-beta.1",
+    "loaders": [
+      "paper",
+      "purpur"
+    ],
+    "patch_existing": true,
+    "existing_id": "xajL67Qz"
   },
   {
-    "repo": "mCases",
-    "pid": "IREfxsxp",
-    "asset": "mCases-1.0.2-paper26.4.1-beta.2.jar",
-    "tag": "paper26.4.1-preview-1.0.2-beta.2",
-    "digest": "sha256:7094e62f7b3a3365e736f73797d306b49824b3683eb5f0591cf767f140bf5552",
-    "commit": "c87d539f60b7bf86a8b2ef329538d7451844e0af",
-    "game": "26.4.1",
+    "repo": "mReports",
+    "pid": "ZRybXlNb",
+    "tag": "paper26.4-preview-1.1.2",
+    "asset": "mReports-1.1.2-paper26.4-beta.1.jar",
+    "commit": "c22fe95ea66e7e5ca058b01bafd06e0311bbea2a",
+    "digest": "sha256:f0f30dbec0940abac522adfa04c6caf5550db1ca97288911404e5f765f9d62ab",
+    "game": "26.4",
     "loader": "paper",
-    "version": "1.0.2-paper26.4.1-beta.2",
-    "base_version": "1.0.2",
-    "base_game": "26.3"
+    "version": "1.1.2-paper26.4-beta.1",
+    "loaders": [
+      "paper",
+      "purpur"
+    ],
+    "patch_existing": true,
+    "existing_id": "L9tNTCkV"
+  },
+  {
+    "repo": "mCommand",
+    "pid": "MC7YZm2z",
+    "tag": "paper26.4-preview-1.1.2",
+    "asset": "mCommand-1.1.2-paper26.4-beta.1.jar",
+    "commit": "adf2c944253396b43ec01b5a12e036f4a4498d18",
+    "digest": "sha256:e754fa319ff26c782931c6347ddba4cb0244d77dee3ef92fe9cc0030668631a5",
+    "game": "26.4",
+    "loader": "paper",
+    "version": "1.1.2-paper26.4-beta.1",
+    "loaders": [
+      "paper",
+      "purpur"
+    ],
+    "patch_existing": true,
+    "existing_id": "e7OwyLcJ"
   },
   {
     "repo": "mEvents",
     "pid": "f24UUNJ6",
-    "asset": "mEvents-1.2.1-paper26.4.1-beta.2.jar",
-    "tag": "paper26.4.1-preview-1.2.1-beta.2",
-    "digest": "sha256:9f5bdb868c9814d566fcbb1be321bb859be92ef947283c84128e13077a46949a",
-    "commit": "9dd36a47db1db85188437730f060b5c3e85bd465",
-    "game": "26.4.1",
+    "tag": "paper26.4-preview-1.2.1",
+    "asset": "mEvents-1.2.1-paper26.4-beta.1.jar",
+    "commit": "5e9dca99a23ca17864465f66712c1240fb8b96a0",
+    "digest": "sha256:f33c0656e4c36b9a49de2b6cd62048965df7548e7458566479eb88f72d47ff86",
+    "game": "26.4",
     "loader": "paper",
-    "version": "1.2.1-paper26.4.1-beta.2",
-    "base_version": "1.2.1",
-    "base_game": "26.3"
+    "version": "1.2.1-paper26.4-beta.1",
+    "loaders": [
+      "paper",
+      "purpur"
+    ],
+    "patch_existing": true,
+    "existing_id": "QneKwUua"
+  },
+  {
+    "repo": "mMotd",
+    "pid": "lRmgIKnn",
+    "tag": "paper26.4-preview-1.1.2",
+    "asset": "mMotd-1.1.2-paper26.4-beta.1.jar",
+    "commit": "8192b344fdb6c3759b7d71ad19a11dbfcd88e275",
+    "digest": "sha256:5d8acd8101bc12fb93b5607da6fee204316aae8385e7e0c5b27aef001c0c66fc",
+    "game": "26.4",
+    "loader": "paper",
+    "version": "1.1.2-paper26.4-beta.1",
+    "loaders": [
+      "paper",
+      "purpur"
+    ],
+    "patch_existing": true,
+    "existing_id": "t1mxaXi0"
+  },
+  {
+    "repo": "mAuction",
+    "pid": "I7GnQouP",
+    "tag": "paper26.4-preview-1.2.2",
+    "asset": "mAuction-1.2.2-paper26.4-beta.1.jar",
+    "commit": "7f3555860c221ed48f4511b9e7a36a02a8819a88",
+    "digest": "sha256:c1f36f54518f38ae63d20567624950b0a17025338083a38ae6243b73a60c458c",
+    "game": "26.4",
+    "loader": "paper",
+    "version": "1.2.2-paper26.4-beta.1",
+    "loaders": [
+      "paper",
+      "purpur"
+    ],
+    "patch_existing": true,
+    "existing_id": "79Qjjv6C"
   }
 ]

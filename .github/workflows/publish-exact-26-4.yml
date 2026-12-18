@@ -1,9 +1,9 @@
-name: Publish exact approved Minecraft betas
+name: Test-evidenced Minecraft 26.4 plugin metadata
 on:
   workflow_dispatch:
 permissions:
   contents: read
-concurrency: exact-minecraft-version-matrix-20261218
+concurrency: exact-26-4-paper-purpur
 jobs:
   publish:
     runs-on: ubuntu-latest
@@ -13,3 +13,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+
